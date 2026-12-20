@@ -1,0 +1,216 @@
+---
+const services = [
+  {
+    title: 'Predictive Modeling',
+    body: 'Forecast demand, churn, and revenue with machine-learning models built on your own data and checked against real outcomes.',
+  },
+  {
+    title: 'Analytics & Dashboards',
+    body: 'Turn scattered spreadsheets and databases into clear dashboards your team actually opens every morning.',
+  },
+  {
+    title: 'Data Pipelines',
+    body: 'Reliable ETL that cleans, joins, and delivers data on schedule, so every report starts from the same truth.',
+  },
+  {
+    title: 'Experimentation',
+    body: 'Design A/B tests and measure them properly, so product and marketing decisions rest on evidence, not hunches.',
+  },
+];
+
+const steps = [
+  { n: '01', title: 'Discover', body: 'We map the business question, the data you have, and what a useful answer looks like.' },
+  { n: '02', title: 'Build', body: 'I clean the data, explore it, and build the model or analysis in short, reviewable iterations.' },
+  { n: '03', title: 'Deliver', body: 'You get results your team can use: a dashboard, an API, or a report with clear next steps.' },
+];
+
+const stack = ['Python', 'SQL', 'pandas', 'scikit-learn', 'PyTorch', 'Spark', 'dbt', 'Airflow', 'Power BI', 'Tableau', 'AWS', 'Docker'];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Abdullah · Data Scientist</title>
+    <meta name="description" content="Abdullah is a data scientist who turns raw data into forecasts, dashboards, and decisions." />
+    <meta property="og:title" content="Abdullah · Data Scientist" />
+    <meta property="og:description" content="Turning raw data into forecasts, dashboards, and decisions." />
+    <meta property="og:url" content="https://abdullah.server.uxcoders.com" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="logo" href="#top">Abdullah<span>.</span></a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#stack">Stack</a>
+        <a class="btn btn-small" href="#contact">Hire me</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Data Scientist</p>
+          <h1>Turn your data into <em>decisions</em>.</h1>
+          <p class="lead">
+            I'm Abdullah. I help teams find the signal in their data: forecasting what comes next,
+            explaining what happened, and building the tools to act on it.
+          </p>
+          <div class="cta">
+            <a class="btn" href="#contact">Start a project</a>
+            <a class="btn btn-ghost" href="#services">See what I do</a>
+          </div>
+        </div>
+        <div class="hero-chart" aria-hidden="true">
+          <svg viewBox="0 0 320 220">
+            <defs>
+              <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="var(--accent)" stop-opacity=".35" />
+                <stop offset="1" stop-color="var(--accent)" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <g stroke="var(--line)" stroke-width="1">
+              <line x1="20" y1="50" x2="300" y2="50" />
+              <line x1="20" y1="100" x2="300" y2="100" />
+              <line x1="20" y1="150" x2="300" y2="150" />
+              <line x1="20" y1="200" x2="300" y2="200" />
+            </g>
+            <path d="M20 170 L60 150 L100 160 L140 120 L180 128 L220 90 L260 70 L300 40 L300 200 L20 200 Z" fill="url(#g)" />
+            <path class="trend" d="M20 170 L60 150 L100 160 L140 120 L180 128 L220 90" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round" />
+            <path d="M220 90 L260 70 L300 40" fill="none" stroke="var(--accent)" stroke-width="3" stroke-dasharray="6 6" />
+            <circle cx="220" cy="90" r="5" fill="var(--accent)" />
+            <text x="228" y="112" fill="var(--muted)" font-size="11">forecast →</text>
+          </svg>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <h2>What I do</h2>
+        <div class="grid">
+          {services.map((s) => (
+            <article class="card">
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="process" class="section">
+        <h2>How we work together</h2>
+        <ol class="steps">
+          {steps.map((s) => (
+            <li>
+              <span class="num">{s.n}</span>
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section id="stack" class="section">
+        <h2>Tools I use</h2>
+        <ul class="chips">
+          {stack.map((t) => <li>{t}</li>)}
+        </ul>
+      </section>
+
+      <section id="contact" class="section contact">
+        <h2>Have a data problem?</h2>
+        <p class="lead">Tell me what you're trying to figure out. I'll reply with how I'd approach it.</p>
+        <a class="btn" href="mailto:hello@abdullah.server.uxcoders.com">Get in touch</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© {new Date().getFullYear()} Abdullah · Data Scientist</p>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg: #0b0f17;
+    --surface: #121826;
+    --text: #e8ecf3;
+    --muted: #8b95a8;
+    --line: #232c3d;
+    --accent: #4fd1c5;
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3 { line-height: 1.15; margin: 0 0 .6em; }
+  p { margin: 0 0 1em; }
+
+  .nav {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem clamp(1rem, 5vw, 4rem);
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .logo { font-weight: 800; font-size: 1.25rem; }
+  .logo span { color: var(--accent); }
+  .nav nav { display: flex; gap: 1.5rem; align-items: center; }
+  .nav nav a:not(.btn) { color: var(--muted); }
+  .nav nav a:not(.btn):hover { color: var(--text); }
+
+  .btn {
+    display: inline-block; padding: .8rem 1.4rem; border-radius: 999px;
+    background: var(--accent); color: #062421; font-weight: 600;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px color-mix(in srgb, var(--accent) 35%, transparent); }
+  .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+  .btn-small { padding: .45rem 1rem; }
+
+  main { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 5vw, 2rem); }
+
+  .hero {
+    display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center;
+    min-height: 80vh; padding: 4rem 0;
+  }
+  .eyebrow { color: var(--accent); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; }
+  h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); letter-spacing: -.02em; }
+  h1 em { font-style: normal; color: var(--accent); }
+  .lead { color: var(--muted); font-size: 1.15rem; max-width: 38rem; }
+  .cta { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+  .hero-chart { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 1.5rem; }
+  .trend { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 1.6s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .trend { animation: none; stroke-dashoffset: 0; } }
+
+  .section { padding: 5rem 0; border-top: 1px solid var(--line); }
+  .section h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); margin-bottom: 2rem; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.75rem; }
+  .card h3 { font-size: 1.15rem; }
+  .card p { color: var(--muted); margin: 0; }
+
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .steps .num { display: block; color: var(--accent); font-weight: 700; font-size: 1.75rem; margin-bottom: .5rem; }
+  .steps p { color: var(--muted); }
+
+  .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+  .chips li { padding: .5rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+
+  .contact { text-align: center; }
+  .contact .lead { margin: 0 auto 2rem; }
+
+  .footer { text-align: center; color: var(--muted); padding: 2rem; border-top: 1px solid var(--line); font-size: .9rem; }
+
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .steps { grid-template-columns: 1fr; }
+    .nav nav a:not(.btn) { display: none; }
+  }
+</style>
