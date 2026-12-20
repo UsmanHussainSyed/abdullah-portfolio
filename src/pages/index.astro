@@ -1,30 +1,25 @@
 ---
-const services = [
-  {
-    title: 'Predictive Modeling',
-    body: 'Forecast demand, churn, and revenue with machine-learning models built on your own data and checked against real outcomes.',
-  },
-  {
-    title: 'Analytics & Dashboards',
-    body: 'Turn scattered spreadsheets and databases into clear dashboards your team actually opens every morning.',
-  },
-  {
-    title: 'Data Pipelines',
-    body: 'Reliable ETL that cleans, joins, and delivers data on schedule, so every report starts from the same truth.',
-  },
-  {
-    title: 'Experimentation',
-    body: 'Design A/B tests and measure them properly, so product and marketing decisions rest on evidence, not hunches.',
-  },
+const capabilities = [
+  { title: 'Predictive Modeling', body: 'Forecast demand, churn, and revenue with models built on your data and validated against real outcomes.' },
+  { title: 'Analytics & Decision Dashboards', body: 'One trusted view of the business, designed around the decisions leaders actually make each week.' },
+  { title: 'Data Strategy & Pipelines', body: 'Reliable data foundations: clean, governed pipelines that make every report start from the same truth.' },
+  { title: 'Experimentation & Causal Insight', body: 'Rigorous A/B testing and causal analysis so investments are backed by evidence, not intuition.' },
+  { title: 'Applied Machine Learning', body: 'From classification to NLP, production-ready models deployed where your teams already work.' },
 ];
 
-const steps = [
-  { n: '01', title: 'Discover', body: 'We map the business question, the data you have, and what a useful answer looks like.' },
-  { n: '02', title: 'Build', body: 'I clean the data, explore it, and build the model or analysis in short, reviewable iterations.' },
-  { n: '03', title: 'Deliver', body: 'You get results your team can use: a dashboard, an API, or a report with clear next steps.' },
+const insights = [
+  { tag: 'Perspective', title: 'Why most dashboards go unused, and how to build ones that drive decisions', time: '5 min read' },
+  { tag: 'Article', title: 'Forecasting under uncertainty: a practical guide for operations leaders', time: '7 min read' },
+  { tag: 'Perspective', title: 'Start with the decision, not the data: framing analytics projects that pay off', time: '4 min read' },
 ];
 
-const stack = ['Python', 'SQL', 'pandas', 'scikit-learn', 'PyTorch', 'Spark', 'dbt', 'Airflow', 'Power BI', 'Tableau', 'AWS', 'Docker'];
+const approach = [
+  { n: '01', title: 'Frame the question', body: 'Every engagement starts with the business decision at stake and what a useful answer looks like.' },
+  { n: '02', title: 'Build the evidence', body: 'Data is cleaned, explored, and modeled in short iterations, with findings reviewed together at each step.' },
+  { n: '03', title: 'Deliver impact', body: 'Results land as tools your team can use: a dashboard, a model in production, or a clear recommendation.' },
+];
+
+const sectors = ['Retail & E-commerce', 'Financial Services', 'Healthcare', 'Technology', 'Logistics', 'Marketing & Growth'];
 ---
 
 <html lang="en">
@@ -33,184 +28,279 @@ const stack = ['Python', 'SQL', 'pandas', 'scikit-learn', 'PyTorch', 'Spark', 'd
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>Abdullah · Data Scientist</title>
-    <meta name="description" content="Abdullah is a data scientist who turns raw data into forecasts, dashboards, and decisions." />
+    <meta name="description" content="Abdullah is a data scientist helping organizations turn data into better decisions." />
     <meta property="og:title" content="Abdullah · Data Scientist" />
-    <meta property="og:description" content="Turning raw data into forecasts, dashboards, and decisions." />
+    <meta property="og:description" content="Helping organizations turn data into better decisions." />
     <meta property="og:url" content="https://abdullah.server.uxcoders.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   </head>
   <body>
     <header class="nav">
-      <a class="logo" href="#top">Abdullah<span>.</span></a>
-      <nav>
-        <a href="#services">Services</a>
-        <a href="#process">Process</a>
-        <a href="#stack">Stack</a>
-        <a class="btn btn-small" href="#contact">Hire me</a>
-      </nav>
+      <div class="wrap nav-inner">
+        <a class="logo" href="#top">Abdullah</a>
+        <nav>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#insights">Insights</a>
+          <a href="#approach">Approach</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero">
-        <div class="hero-text">
-          <p class="eyebrow">Data Scientist</p>
-          <h1>Turn your data into <em>decisions</em>.</h1>
-          <p class="lead">
-            I'm Abdullah. I help teams find the signal in their data: forecasting what comes next,
+        <div class="wrap hero-inner">
+          <p class="kicker">Data Science · Analytics · Machine Learning</p>
+          <h1>Helping organizations turn data into better decisions</h1>
+          <p class="hero-lead">
+            I partner with leaders to find the signal in their data, forecasting what comes next,
             explaining what happened, and building the tools to act on it.
           </p>
-          <div class="cta">
-            <a class="btn" href="#contact">Start a project</a>
-            <a class="btn btn-ghost" href="#services">See what I do</a>
+          <a class="arrow-link light" href="#contact">Work with me <span>→</span></a>
+        </div>
+        <svg class="hero-art" viewBox="0 0 600 400" aria-hidden="true">
+          <path d="M0 330 C120 300 180 340 260 260 S420 200 600 60" fill="none" stroke="#2f5bff" stroke-width="2" />
+          <path d="M0 360 C140 340 220 360 300 300 S460 230 600 140" fill="none" stroke="#7fa0ff" stroke-width="1" opacity=".6" />
+          <path d="M0 380 C160 370 260 380 340 340 S500 290 600 220" fill="none" stroke="#7fa0ff" stroke-width="1" opacity=".35" />
+        </svg>
+      </section>
+
+      <section id="insights" class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Featured insights</h2>
+            <a class="arrow-link" href="#contact">Discuss a topic <span>→</span></a>
+          </div>
+          <div class="insights">
+            {insights.map((i, idx) => (
+              <article class={`insight ${idx === 0 ? 'featured' : ''}`}>
+                <div class="insight-img" aria-hidden="true"></div>
+                <p class="tag">{i.tag}</p>
+                <h3>{i.title}</h3>
+                <p class="meta">{i.time}</p>
+              </article>
+            ))}
           </div>
         </div>
-        <div class="hero-chart" aria-hidden="true">
-          <svg viewBox="0 0 320 220">
-            <defs>
-              <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0" stop-color="var(--accent)" stop-opacity=".35" />
-                <stop offset="1" stop-color="var(--accent)" stop-opacity="0" />
-              </linearGradient>
-            </defs>
-            <g stroke="var(--line)" stroke-width="1">
-              <line x1="20" y1="50" x2="300" y2="50" />
-              <line x1="20" y1="100" x2="300" y2="100" />
-              <line x1="20" y1="150" x2="300" y2="150" />
-              <line x1="20" y1="200" x2="300" y2="200" />
-            </g>
-            <path d="M20 170 L60 150 L100 160 L140 120 L180 128 L220 90 L260 70 L300 40 L300 200 L20 200 Z" fill="url(#g)" />
-            <path class="trend" d="M20 170 L60 150 L100 160 L140 120 L180 128 L220 90" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round" />
-            <path d="M220 90 L260 70 L300 40" fill="none" stroke="var(--accent)" stroke-width="3" stroke-dasharray="6 6" />
-            <circle cx="220" cy="90" r="5" fill="var(--accent)" />
-            <text x="228" y="112" fill="var(--muted)" font-size="11">forecast →</text>
-          </svg>
+      </section>
+
+      <section id="capabilities" class="section alt">
+        <div class="wrap two-col">
+          <div>
+            <p class="kicker dark">Capabilities</p>
+            <h2>How I help</h2>
+            <p class="muted">End-to-end data science, from the first question to a solution your team uses every day.</p>
+          </div>
+          <ul class="cap-list">
+            {capabilities.map((c) => (
+              <li>
+                <h3>{c.title}</h3>
+                <p>{c.body}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      <section id="services" class="section">
-        <h2>What I do</h2>
-        <div class="grid">
-          {services.map((s) => (
-            <article class="card">
-              <h3>{s.title}</h3>
-              <p>{s.body}</p>
-            </article>
-          ))}
+      <section class="statement">
+        <div class="wrap">
+          <blockquote>
+            “The value of data isn't in the model. It's in the decision the model makes possible.”
+          </blockquote>
+          <p class="attrib">Abdullah, Data Scientist</p>
         </div>
       </section>
 
-      <section id="process" class="section">
-        <h2>How we work together</h2>
-        <ol class="steps">
-          {steps.map((s) => (
-            <li>
-              <span class="num">{s.n}</span>
-              <h3>{s.title}</h3>
-              <p>{s.body}</p>
-            </li>
-          ))}
-        </ol>
+      <section id="approach" class="section">
+        <div class="wrap">
+          <div class="section-head"><h2>My approach</h2></div>
+          <ol class="approach">
+            {approach.map((a) => (
+              <li>
+                <span class="num">{a.n}</span>
+                <h3>{a.title}</h3>
+                <p>{a.body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
       </section>
 
-      <section id="stack" class="section">
-        <h2>Tools I use</h2>
-        <ul class="chips">
-          {stack.map((t) => <li>{t}</li>)}
-        </ul>
+      <section id="about" class="section alt">
+        <div class="wrap two-col">
+          <div>
+            <p class="kicker dark">About</p>
+            <h2>Rigor of research. Pace of a partner.</h2>
+          </div>
+          <div>
+            <p class="lead-dark">
+              I'm Abdullah, a data scientist working across statistics, machine learning, and data
+              engineering. I bring analytical rigor to commercial questions and stay close to the
+              teams who use the results.
+            </p>
+            <p class="small-label">Sectors</p>
+            <ul class="chips">
+              {sectors.map((s) => <li>{s}</li>)}
+            </ul>
+            <p class="small-label">Toolkit</p>
+            <p class="muted">Python · SQL · pandas · scikit-learn · PyTorch · Spark · dbt · Airflow · Power BI · Tableau · AWS · Docker</p>
+          </div>
+        </div>
       </section>
 
-      <section id="contact" class="section contact">
-        <h2>Have a data problem?</h2>
-        <p class="lead">Tell me what you're trying to figure out. I'll reply with how I'd approach it.</p>
-        <a class="btn" href="mailto:hello@abdullah.server.uxcoders.com">Get in touch</a>
+      <section id="contact" class="cta-band">
+        <div class="wrap cta-inner">
+          <h2>Have a question your data should be answering?</h2>
+          <a class="btn" href="mailto:hello@abdullah.server.uxcoders.com">Get in touch</a>
+        </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>© {new Date().getFullYear()} Abdullah · Data Scientist</p>
+      <div class="wrap">
+        <div class="footer-top">
+          <a class="logo light" href="#top">Abdullah</a>
+          <div class="footer-cols">
+            <div>
+              <p class="f-head">Explore</p>
+              <a href="#capabilities">Capabilities</a>
+              <a href="#insights">Insights</a>
+              <a href="#approach">Approach</a>
+            </div>
+            <div>
+              <p class="f-head">Connect</p>
+              <a href="#contact">Contact</a>
+              <a href="#about">About</a>
+            </div>
+          </div>
+        </div>
+        <p class="copy">© {new Date().getFullYear()} Abdullah. All rights reserved.</p>
+      </div>
     </footer>
   </body>
 </html>
 
 <style is:global>
   :root {
-    --bg: #0b0f17;
-    --surface: #121826;
-    --text: #e8ecf3;
-    --muted: #8b95a8;
-    --line: #232c3d;
-    --accent: #4fd1c5;
-    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-    color-scheme: dark;
+    --navy: #0a1f33;
+    --blue: #2f5bff;
+    --ink: #0b0b0b;
+    --muted: #5b6573;
+    --rule: #d9dde3;
+    --alt: #f4f6f8;
+    --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    --sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: #fff; line-height: 1.55; }
   a { color: inherit; text-decoration: none; }
-  h1, h2, h3 { line-height: 1.15; margin: 0 0 .6em; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.15; margin: 0 0 .5em; }
   p { margin: 0 0 1em; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); }
 
-  .nav {
-    position: sticky; top: 0; z-index: 10;
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 1rem clamp(1rem, 5vw, 4rem);
-    background: color-mix(in srgb, var(--bg) 85%, transparent);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
-  .logo { font-weight: 800; font-size: 1.25rem; }
-  .logo span { color: var(--accent); }
-  .nav nav { display: flex; gap: 1.5rem; align-items: center; }
-  .nav nav a:not(.btn) { color: var(--muted); }
-  .nav nav a:not(.btn):hover { color: var(--text); }
+  /* nav */
+  .nav { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--rule); }
+  .nav-inner { display: flex; align-items: center; gap: 3rem; height: 72px; }
+  .logo { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; color: var(--navy); letter-spacing: -.01em; }
+  .logo.light { color: #fff; }
+  .nav nav { display: flex; gap: 2rem; flex: 1; }
+  .nav nav a { font-size: .95rem; font-weight: 500; padding: 1.5rem 0; border-bottom: 3px solid transparent; }
+  .nav nav a:hover { border-color: var(--blue); }
+  .nav-cta { font-weight: 600; font-size: .95rem; color: var(--blue); }
 
-  .btn {
-    display: inline-block; padding: .8rem 1.4rem; border-radius: 999px;
-    background: var(--accent); color: #062421; font-weight: 600;
-    transition: transform .15s ease, box-shadow .15s ease;
-  }
-  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px color-mix(in srgb, var(--accent) 35%, transparent); }
-  .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
-  .btn-small { padding: .45rem 1rem; }
-
-  main { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 5vw, 2rem); }
-
-  .hero {
-    display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center;
-    min-height: 80vh; padding: 4rem 0;
-  }
-  .eyebrow { color: var(--accent); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; }
-  h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); letter-spacing: -.02em; }
-  h1 em { font-style: normal; color: var(--accent); }
-  .lead { color: var(--muted); font-size: 1.15rem; max-width: 38rem; }
-  .cta { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
-  .hero-chart { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 1.5rem; }
-  .trend { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 1.6s ease-out forwards; }
+  /* hero */
+  .hero { position: relative; overflow: hidden; background: var(--navy); color: #fff; padding: clamp(5rem, 12vw, 9rem) 0; }
+  .hero-inner { position: relative; z-index: 1; }
+  .kicker { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #9fb4ff; margin-bottom: 1.5rem; }
+  .kicker.dark { color: var(--blue); }
+  .hero h1 { font-size: clamp(2.6rem, 6.5vw, 5.25rem); max-width: 15ch; letter-spacing: -.015em; }
+  .hero-lead { font-size: clamp(1.05rem, 1.6vw, 1.3rem); max-width: 40rem; color: #d5ddea; margin: 1.5rem 0 2.5rem; }
+  .hero-art { position: absolute; right: 0; bottom: 0; width: min(60vw, 760px); height: auto; opacity: .9; }
+  .hero-art path:first-child { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.2s ease-out .2s forwards; }
   @keyframes draw { to { stroke-dashoffset: 0; } }
-  @media (prefers-reduced-motion: reduce) { .trend { animation: none; stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .hero-art path:first-child { animation: none; stroke-dashoffset: 0; } }
 
-  .section { padding: 5rem 0; border-top: 1px solid var(--line); }
-  .section h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); margin-bottom: 2rem; }
+  .arrow-link { display: inline-flex; gap: .5rem; align-items: center; font-weight: 600; color: var(--blue); }
+  .arrow-link span { transition: transform .2s ease; }
+  .arrow-link:hover span { transform: translateX(4px); }
+  .arrow-link.light { color: #fff; font-size: 1.1rem; border-bottom: 2px solid var(--blue); padding-bottom: .25rem; }
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.75rem; }
-  .card h3 { font-size: 1.15rem; }
-  .card p { color: var(--muted); margin: 0; }
+  /* sections */
+  .section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
+  .section.alt { background: var(--alt); }
+  .section h2 { font-size: clamp(2rem, 4vw, 3rem); }
+  .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--ink); padding-bottom: 1rem; margin-bottom: 2.5rem; }
+  .section-head h2 { margin: 0; }
+  .muted { color: var(--muted); }
 
-  .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-  .steps .num { display: block; color: var(--accent); font-weight: 700; font-size: 1.75rem; margin-bottom: .5rem; }
-  .steps p { color: var(--muted); }
+  /* insights */
+  .insights { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+  .insight { cursor: default; }
+  .insight-img { aspect-ratio: 4 / 3; margin-bottom: 1.25rem; background:
+      radial-gradient(circle at 75% 30%, #2f5bff 0 18%, transparent 19%),
+      linear-gradient(135deg, #0a1f33 0%, #13325a 60%, #1e4a8a 100%); }
+  .insight:nth-child(2) .insight-img { background:
+      repeating-linear-gradient(90deg, transparent 0 22px, rgba(255,255,255,.08) 22px 24px),
+      linear-gradient(180deg, #2f5bff 0%, #0a1f33 100%); }
+  .insight:nth-child(3) .insight-img { background:
+      radial-gradient(circle at 30% 70%, #9fb4ff 0 22%, transparent 23%),
+      linear-gradient(160deg, #e8edff 0%, #c4d1ff 100%); }
+  .insight.featured .insight-img { aspect-ratio: 16 / 10; }
+  .tag { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: .5rem; }
+  .insight h3 { font-size: 1.35rem; transition: color .15s ease; }
+  .insight.featured h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+  .insight:hover h3 { color: var(--blue); }
+  .meta { font-size: .85rem; color: var(--muted); }
 
-  .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
-  .chips li { padding: .5rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+  /* capabilities */
+  .two-col { display: grid; grid-template-columns: 1fr 1.6fr; gap: clamp(2rem, 6vw, 6rem); }
+  .cap-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .cap-list li { padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
+  .cap-list h3 { font-size: 1.45rem; margin-bottom: .35rem; }
+  .cap-list p { color: var(--muted); margin: 0; }
 
-  .contact { text-align: center; }
-  .contact .lead { margin: 0 auto 2rem; }
+  /* statement */
+  .statement { background: #fff; padding: clamp(4rem, 9vw, 7rem) 0; border-top: 1px solid var(--rule); }
+  blockquote { font-family: var(--serif); font-size: clamp(1.75rem, 3.6vw, 2.9rem); line-height: 1.25; margin: 0; max-width: 28ch; color: var(--navy); }
+  .attrib { margin-top: 1.5rem; font-weight: 600; color: var(--blue); }
 
-  .footer { text-align: center; color: var(--muted); padding: 2rem; border-top: 1px solid var(--line); font-size: .9rem; }
+  /* approach */
+  .approach { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .approach li { border-top: 3px solid var(--blue); padding-top: 1.25rem; }
+  .approach .num { display: block; font-family: var(--serif); font-size: 2.5rem; color: var(--blue); margin-bottom: .5rem; }
+  .approach h3 { font-size: 1.5rem; }
+  .approach p { color: var(--muted); }
 
-  @media (max-width: 760px) {
-    .hero { grid-template-columns: 1fr; min-height: auto; }
-    .steps { grid-template-columns: 1fr; }
-    .nav nav a:not(.btn) { display: none; }
+  /* about */
+  .lead-dark { font-size: 1.2rem; color: var(--ink); margin-bottom: 2rem; }
+  .small-label { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 1.5rem 0 .75rem; }
+  .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chips li { border: 1px solid var(--navy); padding: .4rem .9rem; font-size: .9rem; }
+
+  /* cta */
+  .cta-band { background: var(--blue); color: #fff; padding: clamp(3.5rem, 7vw, 5rem) 0; }
+  .cta-inner { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; }
+  .cta-band h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); max-width: 22ch; margin: 0; }
+  .btn { display: inline-block; background: #fff; color: var(--navy); font-weight: 600; padding: 1rem 2rem; transition: background .15s ease; }
+  .btn:hover { background: #e8edff; }
+
+  /* footer */
+  .footer { background: var(--navy); color: #c9d3e3; padding: 4rem 0 2rem; }
+  .footer-top { display: flex; justify-content: space-between; gap: 3rem; flex-wrap: wrap; padding-bottom: 3rem; border-bottom: 1px solid #23395a; }
+  .footer-cols { display: flex; gap: 5rem; }
+  .footer-cols a { display: block; margin-bottom: .6rem; }
+  .footer-cols a:hover { color: #fff; }
+  .f-head { color: #fff; font-weight: 600; margin-bottom: 1rem; }
+  .copy { font-size: .85rem; margin: 2rem 0 0; }
+
+  @media (max-width: 900px) {
+    .nav nav { display: none; }
+    .nav-inner { justify-content: space-between; }
+    .insights, .approach, .two-col { grid-template-columns: 1fr; }
+    .hero-art { opacity: .35; width: 100%; }
   }
 </style>
